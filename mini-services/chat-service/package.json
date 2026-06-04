@@ -1,0 +1,12 @@
+{
+  "name": "chat-service",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "bun --env-file=../../.env --hot index.ts"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "mongodb": "^6.20.0",
+    "socket.io": "^4.7.0"
+  }
+}
